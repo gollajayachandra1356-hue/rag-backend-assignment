@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Reset Password",
+    "content": "Users can reset their password by going to Settings, then Security, and selecting Reset Password. They will receive a verification code on their registered email address. After verification, they can create a new password."
+  },
+  {
+    "title": "Account Deletion",
+    "content": "Users can delete their account from Account Settings. They must confirm their identity before deletion. Once the account is deleted, user data cannot be recovered."
+  },
+  {
+    "title": "Refund Policy",
+    "content": "Customers can request a refund within 7 days of purchase if the service was not delivered or if there was a verified issue. Refunds are processed within 5 to 7 business days."
+  },
+  {
+    "title": "Order Tracking",
+    "content": "Users can track their order from the Orders section in the dashboard. The tracking page shows the current status, delivery partner details, and estimated delivery time."
+  },
+  {
+    "title": "Profile Update",
+    "content": "Users can update their profile information such as name, phone number, address, and profile picture from the Profile section. Email address changes require verification."
+  },
+  {
+    "title": "Payment Methods",
+    "content": "The platform supports UPI, debit cards, credit cards, net banking, and wallet payments. Users can add or remove saved payment methods from Payment Settings."
+  },
+  {
+    "title": "Customer Support",
+    "content": "Users can contact customer support through the Help Center. Support is available through chat and email. Most queries are answered within 24 hours."
+  }
+]
